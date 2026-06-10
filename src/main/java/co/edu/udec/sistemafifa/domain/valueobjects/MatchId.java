@@ -2,6 +2,7 @@ package co.edu.udec.sistemafifa.domain.valueobjects;
 
 import java.util.UUID;
 
+@SuppressWarnings("unused")
 public record MatchId(UUID value) {
     public MatchId {
         if (value == null) {

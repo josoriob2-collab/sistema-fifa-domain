@@ -1,5 +1,6 @@
 package co.edu.udec.sistemafifa.domain.valueobjects;
 
+@SuppressWarnings("unused")
 public record GoalCount(int value) {
     public GoalCount {
         if (value < 0) {

@@ -1,5 +1,6 @@
 package co.edu.udec.sistemafifa.domain.valueobjects;
 
+@SuppressWarnings("unused")
 public record StadiumCapacity(int value) {
     public StadiumCapacity {
         if (value <= 0) {
